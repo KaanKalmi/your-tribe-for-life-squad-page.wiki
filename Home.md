@@ -1,3 +1,7 @@
+## Sveltekit
+### Documentation
+[Introduction](https://kit.svelte.dev/docs/introduction)
+
 ### Project structure
 ![image](https://github.com/user-attachments/assets/8dd5fce8-e33b-44f8-8d43-50941ab4793c)
 
