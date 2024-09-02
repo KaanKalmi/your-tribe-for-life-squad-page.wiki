@@ -1,6 +1,11 @@
 ## Sveltekit
 ### Documentation
-[Introduction](https://kit.svelte.dev/docs/introduction)
+- [Introduction](https://kit.svelte.dev/docs/introduction)
+- [Routing](https://kit.svelte.dev/docs/routing)
+- [Creating a project](https://kit.svelte.dev/docs/creating-a-project)
+- [Web standards](https://kit.svelte.dev/docs/web-standards)
+- [Form actions](https://kit.svelte.dev/docs/form-actions)
+- [Loading data](https://kit.svelte.dev/docs/load)
 
 ### Project structure
 ![image](https://github.com/user-attachments/assets/8dd5fce8-e33b-44f8-8d43-50941ab4793c)
