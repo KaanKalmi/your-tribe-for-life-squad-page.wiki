@@ -6,6 +6,7 @@
 - [Web standards](https://kit.svelte.dev/docs/web-standards)
 - [Form actions](https://kit.svelte.dev/docs/form-actions)
 - [Loading data](https://kit.svelte.dev/docs/load)
+- [Performance Best Practices](https://kit.svelte.dev/docs/performance)
 
 ### Project structure
 ![image](https://github.com/user-attachments/assets/8dd5fce8-e33b-44f8-8d43-50941ab4793c)
